@@ -9,7 +9,7 @@
 * deletPushMessage
 * quit
 
-## greet
+## <a name="greet"/> greet
 ## join
 ## invite
 ## leave
