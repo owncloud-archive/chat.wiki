@@ -1,4 +1,4 @@
-* [[greet|#greet]]
+* [[greet|#wiki-greet]]
 * join
 * invite
 * leave
