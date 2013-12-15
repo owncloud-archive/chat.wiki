@@ -1,4 +1,4 @@
-* [greet](##greet)
+* [[greet|#greet]]
 * join
 * invite
 * leave
