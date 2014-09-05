@@ -1,4 +1,4 @@
-**0.2.2**
+##0.2.2
 
  - solve ugly error: 
 ```` 
@@ -25,7 +25,7 @@
 
 
 
-**0.2.0**
+##0.2.0
  - fix syntax errors in database.xml
  - fix error with enabling backends 
  - fix upgrade errors
