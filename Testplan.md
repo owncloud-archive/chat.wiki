@@ -5,6 +5,7 @@ If you find something which doesn't work please report it in the [Issue Tracker]
 | --- | --- | --- | --- | --- |
 | 1.1 | Contacts | Open `session1` | All ownCloud users should appear as contacts in the left sidebar. |  <ul><li> [ ] </li></ul>  |
 | 1.2 | Contacts | Open `session1` | When hovering over all avatars an `tipsy` title should appear with the displayname | <ul><li> [ ] </li></ul>  |
+| 1.3 | Contacts | Open session with only 1 user available | A message should be displayed about the lack of users. |
 | 2.1 | Online/Offline state | Open `session1` | The current ownCloud user should be marked as online | <ul><li> [ ] </li></ul>  |
 | 2.2 | Online/Offline state | Open `session2`| The user should be marked as online in `session1`. The user of `session2` should be marked as online in `session1` | <ul><li> [ ] </li></ul>  |
 | 2.3 | Online/Offline state | Close `session2` | The user of `session2` should be marked as offline in `session1` | <ul><li> [ ] </li></ul>  |
