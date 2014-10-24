@@ -14,3 +14,4 @@ Information which can be used to develop the Chat app.
 ### StropheJS
  - http://strophe.im/strophejs/doc/1.0.2/files2/strophe-js.html
  - http://professionalxmpp.com/
+ - https://github.com/legastero/jingle-interop-demos/tree/gh-pages/strophejingle
