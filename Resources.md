@@ -1,0 +1,15 @@
+Information which can be used to develop the Chat app.
+
+## WebRTC
+ - https://talky.io/
+ - https://github.com/otalk 
+ - http://otalk.org/
+ - http://xmpp-ftw.github.io/webrtc-demo/
+ - https://github.com/xmpp-ftw/webrtc-demo/tree/gh-pages
+ 
+
+## XMPP
+ - http://xmpp.org/rfcs/rfc3921.html
+### StropheJS
+ - http://strophe.im/strophejs/doc/1.0.2/files2/strophe-js.html
+ - http://professionalxmpp.com/
