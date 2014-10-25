@@ -6,7 +6,7 @@ Information which can be used to develop the Chat app.
  - http://otalk.org/
  - http://xmpp-ftw.github.io/webrtc-demo/
  - https://github.com/xmpp-ftw/webrtc-demo/tree/gh-pages
- 
+ - https://github.com/ESTOS/strophe.jingle
 
 ## XMPP
  - http://xmpp.org/rfcs/rfc3921.html
