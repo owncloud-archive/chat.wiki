@@ -15,8 +15,8 @@ sudo ejabberdctl restart
 
 ## Shipped Backends
 
- - och
- - xmpp
+ - och (stable)
+ - xmpp (in development)
 
 ## Enabling a backend
 
