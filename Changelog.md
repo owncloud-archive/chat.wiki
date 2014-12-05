@@ -1,4 +1,4 @@
-##0.2.3
+##0.3.0
  - basic XMPP Support
  - new registering system for backends
  - client side rewrite of backend
