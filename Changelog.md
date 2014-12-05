@@ -1,3 +1,10 @@
+##0.2.3
+ - basic XMPP Support
+ - new registering system for backends
+ - client side rewrite of backend
+ - file attachments
+
+
 ##0.2.2
 
  - solve ugly error: 
