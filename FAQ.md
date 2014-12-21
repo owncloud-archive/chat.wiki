@@ -20,16 +20,20 @@ sudo ejabberdctl restart
 
 ## Enabling a backend
 
-Run the following command in the root of your owncloud installation:
+You can enable a chat backend via the admin panel of your owncloud installation or via the command line.
+
+### Via admin
+![backend](https://cloud.githubusercontent.com/assets/2996275/5517670/01150378-88f5-11e4-918c-14c1176b47ea.png)
+
+### Via command line
+
+Run the following command in the root of your owncloud installation to enable a chat backend:
 ````
 ./occ chat-backend:enable backend
 ````
 Replace `backend` with the id of the backend you want to enable, e.g. `och`.
 
-
-## Disabling a backend
-
-Run the following command in the root of your owncloud installation:
+Run the following command in the root of your owncloud installation to disable a chat backend:
 ````
 ./occ chat-backend:disable backend
 ````
