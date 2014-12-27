@@ -39,3 +39,11 @@ Run the following command in the root of your owncloud installation to disable a
 ````
 Replace `backend` with the id of the backend you want to enable, e.g. `och`.
 
+## CSP - Content Security Policy
+````
+// bosh server is at xmpp.example.com:5280/htt-bin
+'custom_csp_policy' =>
+        "default-src 'self' xmpp.example.com:5280/htt-bind ; script-src 'self' 'unsafe-eval'; ".
+        "style-src 'self' 'unsafe-inline'; frame-src *; img-src *; ".
+        "font-src 'self' data:; media-src *",
+````
