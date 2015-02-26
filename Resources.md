@@ -10,6 +10,8 @@ Information which can be used to develop the Chat app.
 
 ## XMPP
  - http://xmpp.org/rfcs/rfc3921.html
+ - https://github.com/jcbrand/converse.js
+ - https://conversejs.org/
 
 ### StropheJS
  - http://strophe.im/strophejs/doc/1.0.2/files2/strophe-js.html
