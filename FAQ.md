@@ -49,16 +49,10 @@ Replace `backend` with the id of the backend you want to enable, e.g. `och`.
 ````
 
 ## Uninstall Chat app
-You'll have to remove the chat tables in your database:
+You'll have to remove the chat tables in your database via an OCC command:
 ````
-DROP TABLE oc_chat_attachments;
-DROP TABLE oc_chat_config;
-DROP TABLE oc_chat_och_conversations;
-DROP TABLE oc_chat_och_messages;
-DROP TABLE oc_chat_och_push_messages;
-DROP TABLE oc_chat_och_users_online;
-DROP TABLE oc_chat_och_users_in_conversation;
-DELETE FROM oc_appconfig WHERE appid='chat';
-````
-It's possible that you have to change `oc_` with your ownCloud DB prefix.
+occ chat:uninstall
+```
+[Documentation about OCC command](https://doc.owncloud.org/server/8.0/admin_manual/configuration_server/occ_command.html?highlight=occ)
+
 
